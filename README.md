@@ -61,6 +61,6 @@
 
 A collaborative project developed with my teammates.
 
-🔗 [View Project on GitHub](https://github.com/Romyajit-Sahoo/Raktasetu)
+🔗 [View Project on GitHub]([https://github.com/Romyajit-Sahoo/Raktasetu](https://github.com/Romyajit-Sahoo/RaktSetu))
 
 **Role:** Team Contributor
