@@ -57,10 +57,3 @@
     <img src="https://img.shields.io/badge/LeetCode-View%20Profile-orange?style=for-the-badge&logo=leetcode" />
   </a>
 </p>
-### 🩸 Raktasetu – Blood Donation Platform
-
-A collaborative project developed with my teammates.
-
-🔗 [View Project on GitHub]([(https://github.com/Romyajit-Sahoo/RaktSetu)])
-
-**Role:** Team Contributor
