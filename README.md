@@ -38,3 +38,22 @@
 - 🤖 Interested in AI and Machine Learning
 - 🚀 Building projects and exploring technology
 - 💡 Believe in learning by doing
+
+
+<h2 align="center">🧩 LeetCode Journey</h2>
+
+<p align="center">
+  <i>Consistently practicing problem-solving and improving my coding skills.</i>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/snehapatro_/">
+    <img src="https://leetcard.jacoblin.cool/snehapatro_?theme=dark&font=Baloo&ext=heatmap" width="500" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/snehapatro_/">
+    <img src="https://img.shields.io/badge/LeetCode-View%20Profile-orange?style=for-the-badge&logo=leetcode" />
+  </a>
+</p>
