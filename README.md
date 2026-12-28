@@ -25,11 +25,7 @@
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,python,c,git,github,vscode">
 </p>
-<h2 align="center">📊 GitHub Statistics</h2>
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=snehalatapatro&show_icons=true&theme=tokyonight">
-</p>
 ## 👩‍💻 About Me
 
 - 🎓 Computer Science Engineering Student
